@@ -39,7 +39,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: ghcr.io/trantheanh135/tubetv-backend:73e78e11556f0967b00e7d65cf8386da2f3d39b6
+          image: ghcr.io/trantheanh135/tubetv-backend:07c9c96135534657a471cc2d2cc3bc8f06256a6c
           ports:
             - containerPort: 8080
           env:
